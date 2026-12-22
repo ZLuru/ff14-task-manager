@@ -249,14 +249,6 @@ export function QuestTable({
       <div className="quest-panel-header">
         <div className="quest-panel-info">
           <h2 className="quest-panel-title">{currentExpansion.name}</h2>
-          <a
-            href={currentExpansion.sourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="source-link"
-          >
-            攻略一覧（Game8）を開く ↗
-          </a>
         </div>
 
         <div className="bulk-actions">

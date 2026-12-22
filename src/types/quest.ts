@@ -42,8 +42,6 @@ export interface ExpansionMeta {
   patchRange: string
   /** テーマアクセントカラー */
   accentColor: string
-  /** 参照元の攻略一覧URL */
-  sourceUrl: string
 }
 
 /** クエストIDごとのステータス保存マップ（未登録キーは未完了として扱う） */

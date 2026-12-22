@@ -10,7 +10,6 @@ export const EXPANSIONS: readonly ExpansionMeta[] = [
     name: '漆黒のヴィランズ',
     patchRange: 'パッチ 5.0〜5.5',
     accentColor: '#a78bfa',
-    sourceUrl: 'https://game8.jp/ff14/308959',
   },
   {
     id: 'endwalker',
@@ -18,7 +17,6 @@ export const EXPANSIONS: readonly ExpansionMeta[] = [
     name: '暁月のフィナーレ',
     patchRange: 'パッチ 6.0〜6.5',
     accentColor: '#60a5fa',
-    sourceUrl: 'https://game8.jp/ff14/416665',
   },
   {
     id: 'dawntrail',
@@ -26,13 +24,11 @@ export const EXPANSIONS: readonly ExpansionMeta[] = [
     name: '黄金のレガシー',
     patchRange: 'パッチ 7.0〜7.56',
     accentColor: '#eab308',
-    sourceUrl: 'https://game8.jp/ff14/621422',
   },
 ] as const
 
 /**
  * 漆黒・暁月・黄金のメインクエスト全件データ（計 455 件）
- * 参照元: Game8 各拡張メインクエスト攻略一覧
  */
 export const MAIN_QUESTS: readonly MainQuest[] = [
   {

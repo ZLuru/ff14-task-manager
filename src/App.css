@@ -365,16 +365,6 @@
   font-weight: 700;
 }
 
-.source-link {
-  font-size: 0.82rem;
-  color: var(--expansion-accent);
-  text-decoration: none;
-}
-
-.source-link:hover {
-  text-decoration: underline;
-}
-
 .bulk-actions {
   display: flex;
   align-items: center;
